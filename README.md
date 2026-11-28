@@ -17,4 +17,4 @@ Coming next: the other maps (12 topics x 10 maps).
 - sw.js - makes it work offline
 - icon.svg, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png - app icons
 
-Fonts: Oswald, Caveat, Courier Prime (SIL Open Font License 1.1), embedded in index.html.
+Fonts: Oswald, Atkinson Hyperlegible, Courier Prime (SIL Open Font License 1.1), embedded in index.html.
