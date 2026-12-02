@@ -31,7 +31,9 @@ Build 10 (2026-12-02): Map 08 Ventilation & Indoor Air added in the same five lo
 
 Build 11 (2026-12-02): Map 10 Post-Storm Check added in the same five looks (storm-damaged cut-away house with a fallen power line, gas meter and LPG, missing roof tiles, a branch on the roof, hanging gutter, sagging ceiling, broken window, water line, wet carpet drying, consumer unit, flooded stove, toilet backflow and generator, 24 spots, 25 green, 5 amber and 22 red jobs, drying clock with the 24 to 48 hour window, drying log that flags anything still wet after 2 days, South Africa + international rules).
 
-Coming next: Map 11 Timber & Pests, then 12.
+Build 12 (2026-12-02): Map 11 Timber & Pests added in the same five looks (cut-away house on timber piers with a mud tube, firewood against the wall, a deck post in the soil, rotten window corner, beam with exit holes, dry rot under the stairs, termite wings on a sill, droppings in a sink cupboard and a pipe gap, 24 spots, 24 green, 2 amber and 22 red jobs, gap size line (6 mm (1/4 in), US CDC), timber and pest log that flags mud tubes, wings, fungus and possible activity, South Africa + international rules).
+
+Build 13 (2026-12-02): Map 12 Move-In & Move-Out added in the same five looks (cut-away house with a person holding a clipboard, meter box, gas meter and valve, water shut-off, front door lock, consumer unit, smoke and CO alarms, faded and damaged curtains, key hook, condition report, deposit receipt and a sold sign, 24 spots, 28 green, 3 amber and 11 red jobs, move-in clock (NSW 7 days, England 30 days), meter and key register that flags fewer keys returned and missing photos, South Africa + international rules). All 12 maps are now in the app.
 
 ## Files
 - index.html - the whole app (design, pages, record and logic; fonts built in)
