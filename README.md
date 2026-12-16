@@ -42,3 +42,5 @@ Build 13 (2026-12-02): Map 12 Move-In & Move-Out added in the same five looks (c
 - icon.svg, icon-192.png, icon-512.png, icon-maskable-512.png, apple-touch-icon.png - app icons
 
 Fonts: Oswald, Atkinson Hyperlegible (easy-read text), Caveat (handwriting, big lines only), Courier Prime (SIL Open Font License 1.1), embedded in index.html.
+
+Build 14 (2026-12-16): The maps page now says '12 topics, all ready. Tap a map to open it.' instead of 'The rest are on the way.' Cache name snag-maps-v16 so installed copies update.
